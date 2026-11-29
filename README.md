@@ -26,4 +26,4 @@ This will generate `output.png` showing the population dynamics over time.
 
 ## Example Output
 
-![Hawk-Dove Population Dynamics](https://media.licdn.com/dms/image/v2/D4E2DAQEDA83ByewT2g/profile-treasury-image-shrink_8192_8192/B4EaFgH3nGHAAU-/0/1792614038197?e=1794013200&v=beta&t=FDefUEd_bgI-NDuP5gEVujmD_t54dQbQyprQYA7TpRo)
+![Hawk-Dove Population Dynamics](output.png)
